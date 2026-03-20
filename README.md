@@ -27,13 +27,16 @@ Tenho experiência tanto acadêmica quanto profissional, atuando no desenvolvime
 Atuação em cursos de graduação nas áreas de:
 - Engenharia de Software
 - Desenvolvimento Web
-- Geoprocessamento
+- Gestão em Tecnologia da Informação
+- Laboratório para produção e Avaliação de Software
+- Gerencia de Projetos
 
 **Atividades:**
 - Planejamento e execução de disciplinas
 - Orientação de TCC
 - Desenvolvimento de atividades práticas com tecnologias modernas
 - Aplicação de metodologias ativas e gamificação
+- Desenvolvimento de aplicações via projetos de pesquisa e extensão
 
 ---
 
@@ -43,28 +46,60 @@ Experiência no desenvolvimento de sistemas completos, incluindo:
 
 #### 🔹 Projetos Acadêmicos
 - Sistema web para gestão de ciclo de palestras
-- Frontend: Vue.js
-- Backend: Spring Boot
+- Frontend: Vue.js (https://github.com/augustoquaresma/ciclo-hidrografia-ui/tree/master)
+- Backend: Spring Boot (https://github.com/augustoquaresma/ciclo-hidrografia/tree/master)
 - Banco de dados: PostgreSQL
 - Deploy: Heroku + DNS personalizado
+- 
 
 #### 🔹 Experiência Profissional (FADESP / Setor Público)
 - Desenvolvimento e manutenção de sistemas corporativos
 - Tecnologias:
   - Frontend: Angular, AngularJS, JSP, JSF
   - Backend: Spring
-  - Banco: Oracle
+  - Banco: Oracle (com programação via PLSQL)
   - Servidor: WebLogic
 - Aplicação de:
   - Arquitetura em camadas
   - Arquitetura hexagonal
   - Boas práticas de engenharia de software
+  - Projetos: Portal de Serviços, ITCD, Parcelamento e Benéficio Fiscal.
+ 
+#### 🔹 Experiência Profissional COSANPA
+- Desenvolvimento e manutenção de sistemas corporativos
+- Tecnologias:
+  - Frontend: Angular, AngularJS, JSP, JSF
+  - Backend: Spring
+  - Banco: PostgreSQL
+  - Servidor: Apache Tomcat
+- Aplicação de:
+  - Arquitetura em camadas
+  - Arquitetura hexagonal
+  - Boas práticas de engenharia de software
+  - Projetos:
+    - Portal de empregados
+      - Backend: https://github.com/cosanpa-ueds/portal-cosanpa
+      - Frontend: https://github.com/cosanpa-ueds/portal-cosanpa--ui
+      - Visualização: https://empregados.cosanpa.pa.gov.br/#/
+ 
+#### 🔹 Experiência Profissional CIELO - Farol
+- Desenvolvimento e manutenção de sistemas corporativos
+- Tecnologias:
+  - Frontend: Angular, Angularjs e React
+  - Backend: Spring
+  - Banco: PostgreSQL
+  - Engenharia de dados: Python
+  - Repositório de código: Gitlab
+  - Deploy: Jenkins / Gitlab CI /CD
+- Aplicação de:
+  - Arquitetura em camadas
+  - Arquitetura hexagonal
+  - Boas práticas de engenharia de software
+  - Códificação adotando TDD
+  - Projetos Cielo Farol:
+    - Visualização: https://www.cielo.com.br/venda-mais/cielofarol/?srsltid=AfmBOoo0v6tInDkrKJmkzyqTxaOcuk9ujbxOWIggZ7NtWvamZoSMuIKh
 
-#### 🔹 Experiência no Setor Público
-- Atuação como desenvolvedor em sistemas institucionais
-- Evolução e manutenção de sistemas críticos
 
----
 
 ## 🧠 Competências Técnicas
 
@@ -73,11 +108,15 @@ Experiência no desenvolvimento de sistemas completos, incluindo:
 - JavaScript / TypeScript
 - Vue.js
 - Angular
-- HTML, CSS
+- Angular.js
+- HTML, CSS, Javascript
+- Python
 
 ### 🗄️ Banco de Dados
 - PostgreSQL
 - Oracle
+- MariaDB
+- MongoDB
 
 ### 🏗️ Arquitetura & Engenharia
 - Arquitetura em Camadas
@@ -89,85 +128,11 @@ Experiência no desenvolvimento de sistemas completos, incluindo:
 - Git & GitHub
 - Heroku
 - WebLogic
-- Docker (básico)
-
----
-
-## 🌎 Pesquisa & Interesses
-
-- Geoprocessamento e SIG
-- Sensoriamento Remoto
-- Visualização de Dados Científicos
-- Engenharia de Software aplicada à ciência
-- Gamificação no ensino
-- Integração entre dados ambientais e sistemas web
-
----
-
-## 📊 Projetos em Destaque
-
-### 🔹 Sistema Web de Gestão Acadêmica
-Aplicação completa para gerenciamento de atividades acadêmicas.
-
-**Stack:**
-- Vue.js + Bootstrap
-- Spring Boot
-- PostgreSQL
-
----
-
-### 🔹 API REST para Gestão de Notas
-Backend desenvolvido com foco em boas práticas REST.
-
-**Funcionalidades:**
-- CRUD completo
-- Integração com frontend
-- Uso de padrões de projeto
-
----
-
-### 🔹 Aplicações Educacionais com Vue.js
-Projetos voltados ao ensino de desenvolvimento web:
-
-- Consumo de APIs REST
-- Interfaces com Bootstrap
-- Operações CRUD completas
-
----
-
-## 🎓 Formação Acadêmica
-
-- Doutor (ou em andamento) – Área relacionada à Computação/Geografia
-- Mestrado – Área correlata
-- Graduação – Computação / Sistemas de Informação / Geografia
-
-*(Atualize conforme necessário)*
-
----
-
-## 📚 Produção Acadêmica e Atuação
-
-- Orientação de Trabalhos de Conclusão de Curso (TCC)
-- Participação em projetos de pesquisa e extensão
-- Desenvolvimento de soluções tecnológicas aplicadas à educação e meio ambiente
-
----
+- Docker
+- Apache tomcat
 
 ## 🤝 Contato
 
-📧 (seu email aqui)  
+📧 jq.quaresma12@gmail.com   
 🔗 LinkedIn: https://www.linkedin.com/in/josé-augusto-de-sena-quaresma-46057a123/  
 
----
-
-## 🚀 Objetivo
-
-Atuar no desenvolvimento de soluções tecnológicas inovadoras, integrando:
-- Ciência de dados
-- Engenharia de software
-- Visualização de informações
-- Sustentabilidade e Amazônia
-
----
-
-⭐ *“Tecnologia com propósito: conectar dados, pessoas e conhecimento.”*
